@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Loops Example </title>
+</head>
+<body>
+    <h1>Loops Example !</h1>
+    <script>
+        let arr = [1, 4, 5, 2, 6, 7];
+    // for(initialisaton; condition; increment/decrement){}
+    let sum = 0;
+    for (let i = 0; i < arr.length; i++) {
+      sum += arr[i];
+    }
+    console.log("Sum of array elements are: ", sum);
+
+    // Largest value in array
+    let array = [6, 9, 2, 5, 10, 7, 3];
+    let max = array[0];
+    for (let i = 0; i < array.length; i++) {
+      if (array[i] > max) {
+        max = array[i];
+      }
+    }
+    console.log("Largest value in array is: ", max);
+
+    // Second largest value in Array
+    let Array = [6, 9, 2, 5, 10, 7, 3];
+    let largest = arr[0];
+    for(let i=0;i<Array.length;i++){
+        if(Array[i]>largest){
+            largest = Array[i];
+        }
+    }
+    let secondlargest = -1;
+    for(let i =0;i<Array.length;i++){
+        if(Array[i]>secondlargest && Array[i] != largest){
+            secondlargest = Array[i];
+        }
+    }
+    console.log('SecondLargest value in Array is: ',secondlargest);
+
+    // while loop: while(condition){ code block }
+    let arr1 = [6,3,1,7,2,9];
+    console.log('before while loop');
+    i=0;
+    while(i<6){
+        console.log('Inside while loop: index ' + i +' value: ' + arr1[i]);
+        i++;
+    }
+    for(let i=arr1.length;i>0;i--){
+        console.log('Inside for reverse loop: index ' + i +' value: ' + arr1[i]);
+    }
+    i=arr1.length-1;
+    while(i>0){
+        console.log('Inside while reverse loop: index ' + i +' value: ' + arr1[i]);
+        i--;
+    }
+    console.log("after do while loop");
+    i = 0;
+    do {
+      console.log("Inside do while loop: index " + i + " value: " + arr1[i]);
+      i++;
+    } while (i < 6);
+    console.log("after do while loop");
+    i=0;
+    console.log('before for loop, with semicolon');
+    let j =0;
+    for ( let j=0; j<6; j++);{
+      console.log('Inside for loop, with semicolon: index ' + j + ' value: ' + arr1[j]);
+    }
+    console.log('after for loop, with semicolon');
+
+    // for in loop: for (variable in object) { code block }
+    let arr3 = [5,3,1,7,2,9];
+    for (let i in arr3) { // i is index of array
+      console.log("Inside for in loop: index " + i + " value: " + arr3[i]);
+    }
+
+    // let k =0;
+    for (let k in arr3) { // k is index of array
+      console.log("Inside for in loop: index " + k + " value: " + arr3[k]);
+    }
+
+    // for of loop: for (variable of iterable) { code block }
+    for (let value of arr3) {
+      console.log("Inside for of loop: value: " + value);
+    }
+    
+    // forEach loop: array.forEach(function(currentValue, index, arr), thisValue)
+    let arr4 = [5, 3, 1, 7, 2, 9];
+    arr4.forEach(function (value, index) {
+      console.log("Inside forEach loop: index " + index + " value: " + value);
+    });
+ 
+
+    </script>
+</body>
+</html>

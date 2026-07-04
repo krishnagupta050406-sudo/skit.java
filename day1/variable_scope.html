@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Variable Scope in JavaScript</h1>
+</body>
+<script>
+    // sum function to add two numbers 
+    function sum(a,b){
+        return a + b;
+    }
+
+    var a = 10;
+    var b = 20;
+    var c = sum(a,b);
+    console.log("The value of c is :" +c);
+    var d = sum(19,11);
+    console.log("The value of d is :" +d);
+
+    var x = 5;
+    let y = 7;
+    var age = 10;
+    function testScope()
+    {
+        //   x = 10;
+        console.log("The value of x inside the function is :" +x);
+        var x = 20;
+        console.log("The value of x inside the function is :" +x);
+        // y = 30;
+        // console.log("The value of y inside the function is :" +x);
+        let y = 40; 
+        console.log("The value of y inside the function is :" +y);
+        age = 30;
+        console.log("The value of age inside the function is :" +age);
+        var age = 20;
+         console.log("The value of age inside the function is :" +age);
+
+
+    }
+
+
+testScope();
+console.log("The value of x is :" +x);
+console.log("The value of y is :" +y);
+console.log("The value of age is :" +age);
+
+// testVarScope();, var class = "1" // global,
+// inside function class = "3"; var class = "2" // local, console.log(class) // 2, console.log
+
+var year = "1st"; // global variable
+function testVarScope()
+{
+    //year="2nd"; //local variable
+    console.log("The value of year inside the function is :" +year);
+    var year = "3rd"; // local variable
+    console.log("the value of year inside the function is :" + year);
+}
+console.log("The value of year is : " + year);
+
+
+
+
+
+
+
+</script>
+</html>

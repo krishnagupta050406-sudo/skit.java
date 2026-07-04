@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Array Example </title>
+</head>
+
+<body>
+    <h1>Array Example !</h1>
+    <script>
+        var val1 = 1;
+
+        var val2 = 2;
+
+        var val3 = "a";
+
+        var val4 = "b";
+
+        var val5 = true;
+
+
+        var arr = [1, 2, 3, 4, 5, "a", "b", true, 19.76, 12.05];
+        //  index starts from 0
+
+
+        console.log(arr[7]);
+
+        console.log('arr.length : ' , arr.length );
+
+        arr[7] = false;
+
+        console.log('arr[7] after change : ',arr[7]);
+
+        arr.push(98);//add new value at the ned of an array
+        console.log(' arr after push :' ,arr);
+
+        arr.pop();//remove last value from array
+        console.log(' arr after pop :' ,arr);
+
+        arr.unshift(98);//add new value at the start of array
+        console.log(' arr after unshift :' ,arr);
+
+        arr.shift();//remove first value from array
+        console.log(' arr after shift :' ,arr);
+        // want to add new value as : 98 at index 2
+
+        arr[0] = "abcd";// add new value at index 0
+        console.log('arr after adding new value at index 0: ',arr);
+
+        arr[12] = "xyd";//add new value at index 12
+        console.log('arr after adding new value at index 12: ',arr);
+
+        console.log(arr[10]);
+        console.log(arr[12]);
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Function Example </title>
+</head>
+<body>
+    <h1>Function Example!</h1>
+</body>
+<script>
+    function add(a, b) {
+      return a + b;
+    }
+    console.log("Sum of 5 and 10 is: " + add(5, 10));
+
+    // let inputValue = prompt("Enter a number to print its table: ");
+    // //   inputValue = parseInt(inputValue);
+    // inputValue = Number(inputValue);
+    // console.log("Table of ", inputValue);
+
+    // function printtable(num) {
+    //   for (let i = 1; i <= 10; i++) {
+    //     console.log(num + " * " + i + " = " + num * i);
+    //   }
+    // }
+    // printtable(inputValue);
+
+    // OR
+    // for (let i = 1; i <= 10; i++) {
+    //   console.log(inputValue + " * " + i + " = " + inputValue * i);
+    // }
+
+    // lambda function
+    let sumLambda = (a,b) => a+b;
+    console.log('Sum of 5 and 10 using normal function: ',add(5,10));
+    console.log('Sum of 5 and 10 using lambda function: ',sumLambda(5,10));
+
+    // lambda function to calculate square of a number
+    const square = x => x*x;
+    console.log('Square of 5 is: ' + square(5));
+
+    // java script object
+
+    let studentName;
+    let studentDYOB;
+    let studentAddress;
+    let studentPhone;
+
+    // this is not a valid array syntax
+    // let arr = [namr:"rohan", dob: "11-08-2007", address: "jagatpura, jaipur", phone: "1234567890"];
+    // object , key value pair
+     let studentInfo = {
+        name: 'Rohit',
+        dob: '11-08-2007',
+        address: 'Jagatpura, jaipur',
+        phone: '1234567890',
+        skills: ['JavaScript','Python','Java'],
+        addressInfo:{
+            city:'Jaipur',
+            state:'Rajasthan',
+            country:'India'
+        
+     }
+     };
+     console.log(studentInfo['name']); // 1st way to access object property
+     console.log(studentInfo.name); // 2nd way to access object property
+     studentInfo.name = 'Mohit';
+     studentInfo['name'] = 'Mohit';
+     console.log(studentInfo);
+     console.log(Object.keys(studentInfo)); // to get all keys of object
+
+     studentInfo.phone = '2345678910'
+     studentInfo["phone"] = '2345678910'
+     console.log(studentInfo);
+     console.log(Object.keys(studentInfo));
+
+</script>
+</html>

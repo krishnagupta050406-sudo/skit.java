@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width='device-width', initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1.Arthematic Operators: +,-,/,*,%
+        // 2.Relational Operators: >,<,>=,<=,==,!=
+        // 3.Logical Operators: &&,||,!
+
+        // + : Arthematic Operator, addition
+        // +: concatemation operator, string concatemation
+
+        let a = "20";
+        let b = 20;
+        let c = a % b;
+        let d = a!==b;
+        // == : value check, type ignore
+        // === : value check, type check
+        console.log("The value of c is :" + c);
+        console.log("The value of d is :" + d);
+        let e = 10;
+
+        console.log(e++);
+        console.log(e);
+        // e = ++e; //prefix
+        // e = e++; //suffix
+        // ++ : plus value"1"
+        let f= 10;
+        f = f++; // 10
+        console.log("f",f);
+        let h = f++;
+        console.log("h ",h);
+        console.log("f", f);
+
+        // Logical Operators
+        let g = 10>5 &&  5<8 && 6<8;
+        console.log('g', g);
+        let l = 10>5 || 5>8 && 6>8 && 8<10;
+        console.log('l',l);
+        let k = 10<5 && 5<8 || 6>8 || 8<10;
+            console.log('k',k);
+    </script>
+    
+</body>
+</html>
